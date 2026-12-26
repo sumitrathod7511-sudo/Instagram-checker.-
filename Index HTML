@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Insta Boost</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🚀 Insta Boost</h1>
+  <p>Welcome to your dashboard!</p>
+<h3 id="datetime"></h3>
+  <div class="card">
+  <h2>🔐 Login</h2>
+
+  <input type="text" id="loginName" placeholder="Username">
+
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="loginUser()">Login</button>
+
+  <h3 id="loginMessage"></h3>
+  </div>
+  <h2 id="welcome"></h2>
+
+<input type="text" id="username" placeholder="Enter your name">
+
+<button onclick="welcomeUser()">Submit</button>
+  <div id="dashboard" style="display:none;">
+  <div id="dashboard" style="display:block;">
+
+  <div class="card">
+    <h2>👥 Followers</h2>
+    <h1 id="followers">1250</h1>
+    <button onclick="addFollower()">+ Add Follower</button>
+  </div>
+
+  <div class="card">
+    <h2>❤️ Likes</h2>
+    <h1 id="likes">850</h1>
+    <button onclick="addLike()">+ Add Like</button>
+  </div>
+
+  <div class="card">
+    <h2>👁️ Views</h2>
+    <h1 id="views">5400</h1>
+    <button onclick="addView()">+ Add View</button>
+  </div>
+
+  <button onclick="resetAll()">Reset All</button>
+  <button onclick="toggleMode()">🌙 Change Theme</button>
+<button onclick="logoutUser()">Logout</button>
+      </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
